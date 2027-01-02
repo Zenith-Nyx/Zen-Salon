@@ -1,0 +1,43 @@
+[
+  {
+    "Author": "Zen",
+    "Name": "Zen Salon",
+    "InternalName": "ZenSalon",
+    "AssemblyVersion": "0.21.2.0",
+    "Description": "Finds everything in your Penumbra mods that can be worn by itself: glasses, bags, belts, hats, tails, jewellery, weapons and tattoos. Mix the pieces as you like, with any outfit and in your own colours, and see them on your character in a preview before you put them on. The page Upscale outfit makes clothes fit you that were made for another body. Your mods are only read, and friends get small copies of just what you wear. Needs Penumbra and Glamourer. Type /zsalon to open it.",
+    "Punchline": "Pieces out of all your mods, mixed freely, and outfits that fit your own body: /zsalon",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Zen-Cyan/Zen-Salon",
+    "Tags": [
+      "mods",
+      "jewellery",
+      "accessories",
+      "glamour",
+      "weapons",
+      "tattoos",
+      "outfits"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "Changelog": "0.21.2: the page has a new address, nothing else changed. Repaired in 0.21.1: a mod with a broken point in its model could fill the memory when it was made to fit. New in 0.21: Upscale outfit: the row on top shows everything you wear, head, gloves and shoes too, with a small cross on each piece to take it off. An outfit from the list goes on whole. New tick: fit whatever I put on, by itself. Outfits fit far better than before: cloth gives way as a whole, like a blanket over a knee, and keeps the folds its maker gave it instead of crumpling. Buckles and buttons stay on their straps. No line across you where the outfit's skin ends and yours goes on, arms that are modelled in a pose stay whole, piercings stay in the skin and their chains stay whole, tight tops are smooth, and bodies with underwear, corsets and layers of cloth come out right. Hands in gloves and feet in shoes stay as they were made. A right click on a fitted outfit has Unfit: then it is the original again. A new edition of a mod in another folder no longer breaks your pieces and looks. \"Put it back\" also works after a look. Group pose: your pieces also show if another posing plugin gives your copy a place of its own. Many small repairs.",
+    "IconUrl": "https://raw.githubusercontent.com/Zen-Cyan/Zen-Salon/main/ZenSalon/icon.png",
+    "ImageUrls": [
+      "https://raw.githubusercontent.com/Zen-Cyan/Zen-Salon/main/ZenSalon/image1.png",
+      "https://raw.githubusercontent.com/Zen-Cyan/Zen-Salon/main/ZenSalon/image2.png",
+      "https://raw.githubusercontent.com/Zen-Cyan/Zen-Salon/main/ZenSalon/image3.png",
+      "https://raw.githubusercontent.com/Zen-Cyan/Zen-Salon/main/ZenSalon/image4.png",
+      "https://raw.githubusercontent.com/Zen-Cyan/Zen-Salon/main/ZenSalon/image5.png"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": "1798897510",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Zen-Cyan/Zen-Salon/main/ZenSalon/ZenSalon-0.21.2.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Zen-Cyan/Zen-Salon/main/ZenSalon/ZenSalon-0.21.2.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Zen-Cyan/Zen-Salon/main/ZenSalon/ZenSalon-0.21.2.zip"
+  }
+]
